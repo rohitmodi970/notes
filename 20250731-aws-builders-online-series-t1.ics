@@ -1,0 +1,11 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:Join us on 31 July\, 2025 to jumpstart your cloud journey with AWS with engaging tracks and step-by-step architectural best practices including demonstrations to help you get started.\n\nLog in link: https://builders-apj.virtual.awsevents.com/\n\nView latest agenda: https://aws.amazon.com/events/builders-online-series/#agenda\n\nQuestions? Email us at aws-apj-marketing@amazon.com\n\n-------------------------------------------------------\nSession Timing\n--------------------------------------------------------\n\nAustralia - GMT+10 (AEST) 10am\n\nNew Zealand - GMT+12 (NZST) 12pm\n\nSingapore / Malaysia / Philippines - GMT+8 (SGT/MYT/PHT) 8:00am\n\nThailand / Vietnam - GMT+7 (ICT) 7:00am\n\nIndonesia - GMT+7 (WIB) ) 7:00am\n\nPakistan - GMT+5 (PKT) 5:00am\n\nIndia - GMT+5.30 (IST) 5:30am\n\nSri Lanka - GMT+5.30 (SLT) 5:30am\n\nKorea - GMT+9 (KST) 9:00am\n\nJapan - GMT+9 (JST) 9:00am\n
+DTSTART:20250731T000000Z
+DTEND:20250731T033000Z
+LOCATION:https://builders-apj.virtual.awsevents.com/
+SUMMARY;LANGUAGE=en-us:AWS Builders Online Series
+END:VEVENT
+END:VCALENDAR
